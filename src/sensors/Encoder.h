@@ -2,9 +2,9 @@
 #define ENCODER_LIB_H
 
 #include "Arduino.h"
-#include "../common/foc_utils.h"
-#include "../common/time_utils.h"
-#include "../common/base_classes/Sensor.h"
+#include "../foc_utils.h"
+#include "../time_utils.h"
+#include "../Sensor.h"
 
 
 /**

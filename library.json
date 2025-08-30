@@ -1,5 +1,24 @@
 {
-    "build": {
-      "libArchive": false
+  "name": "Simple FOC Sensors",
+  "version": "2.3.5",
+  "description": "A sensor-only subset of the SimpleFOC library, providing support for various position sensors like encoders, magnetic sensors, and hall sensors.",
+  "keywords": "sensors, encoder, magnetic, hall, position",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simplefoc/SimpleFOC.git"
+  },
+  "authors": [
+    {
+      "name": "simplefoc",
+      "email": "info@simplefoc.com",
+      "url": "https://docs.simplefoc.com"
     }
+  ],
+  "license": "MIT",
+  "homepage": "https://docs.simplefoc.com",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "build": {
+    "libArchive": false
+  }
 }

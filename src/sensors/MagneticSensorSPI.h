@@ -4,9 +4,9 @@
 
 #include "Arduino.h"
 #include <SPI.h>
-#include "../common/base_classes/Sensor.h"
-#include "../common/foc_utils.h"
-#include "../common/time_utils.h"
+#include "../Sensor.h"
+#include "../foc_utils.h"
+#include "../time_utils.h"
 
 #define DEF_ANGLE_REGISTER 0x3FFF
 

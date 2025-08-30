@@ -2,9 +2,9 @@
 #define HALL_SENSOR_LIB_H
 
 #include "Arduino.h"
-#include "../common/base_classes/Sensor.h"
-#include "../common/foc_utils.h"
-#include "../common/time_utils.h"
+#include "../Sensor.h"
+#include "../foc_utils.h"
+#include "../time_utils.h"
 
 // seq 1 > 5 > 4 > 6 > 2 > 3 > 1     000 001 010 011 100 101 110 111
 const int8_t ELECTRIC_SECTORS[8] = { -1,  0,  4,  5,  2,  1,  3 , -1 };

@@ -3,9 +3,9 @@
 
 #include "Arduino.h"
 #include <Wire.h>
-#include "../common/base_classes/Sensor.h"
-#include "../common/foc_utils.h"
-#include "../common/time_utils.h"
+#include "../Sensor.h"
+#include "../foc_utils.h"
+#include "../time_utils.h"
 
 struct MagneticSensorI2CConfig_s  {
   uint8_t chip_address;
